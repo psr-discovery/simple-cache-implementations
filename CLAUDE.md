@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 `psr-discovery/simple-cache-implementations` is the PSR-16 (Simple Cache) candidate registry of the [PSR Discovery](https://github.com/psr-discovery) suite: an ordered list of known `psr/simple-cache-implementation` packages, each with a version constraint and a closure that builds it. It holds no discovery logic. The engine (`PsrDiscovery\Discover`, `CandidatesCollection`, `CandidateEntity`, the abstract `Implementation`) lives in the separate `psr-discovery/discovery` repo, required here as `^1.5`, the release that added `Discover::simpleCache()`, and read from `vendor/psr-discovery/discovery`.
 
-The other six `*-implementations` repos share this layout, tooling and config file for file. `psr-discovery/all` is a metapackage that requires all seven.
+The other seven `*-implementations` repos share this layout, tooling and config file for file. `psr-discovery/all` is a metapackage that requires all eight.
 
 ## Commands
 
