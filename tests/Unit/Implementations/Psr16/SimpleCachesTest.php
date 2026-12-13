@@ -185,6 +185,15 @@ it('appends the candidates that need configuration in allCandidates()', function
     ]);
 });
 
+it('lists Laravel from 12 and none of the releases before it', function (string $package): void {
+    $version = SimpleCaches::allCandidates()->get($package)?->getVersion() ?? '';
+
+    expect(Semver::satisfies('12.0.0', $version))->toBeTrue()
+        ->and(Semver::satisfies('13.0.0', $version))->toBeTrue()
+        ->and(Semver::satisfies('11.47.0', $version))->toBeFalse()
+        ->and(Semver::satisfies('7.30.6', $version))->toBeFalse();
+})->with(['laravel/framework', 'illuminate/cache']);
+
 it('gives every candidate a version constraint Composer can parse', function (): void {
     $parser = new VersionParser();
 

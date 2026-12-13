@@ -48,10 +48,10 @@ The following implementations can be discovered, but require manual instantiatio
 -   [chillerlan/php-cache](https://github.com/chillerlan/php-cache) ^4.0 | ^5.0
 -   [desarrolla2/cache](https://github.com/desarrolla2/Cache) ^3.0
 -   [hyperf/cache](https://github.com/hyperf/cache) ^2.0 | ^3.0
--   [illuminate/cache](https://github.com/illuminate/cache) ^7.0 | ^8.0 | ^9.0 | ^10.0 | ^11.0 | ^12.0 | ^13.0
+-   [illuminate/cache](https://github.com/illuminate/cache) ^12.0 | ^13.0
 -   [kodus/file-cache](https://github.com/kodus/file-cache) ^1.0 | ^2.0
 -   [laminas/laminas-cache](https://github.com/laminas/laminas-cache) ^3.0 | ^4.0
--   [laravel/framework](https://github.com/laravel/framework) ^7.0 | ^8.0 | ^9.0 | ^10.0 | ^11.0 | ^12.0 | ^13.0
+-   [laravel/framework](https://github.com/laravel/framework) ^12.0 | ^13.0
 -   [matthiasmullie/scrapbook](https://github.com/matthiasmullie/scrapbook) ^1.4
 -   [neos/cache](https://github.com/neos/cache) ^7.0 | ^8.0 | ^9.0
 -   [nette/caching](https://github.com/nette/caching) ^3.3.1 | ^4.0
