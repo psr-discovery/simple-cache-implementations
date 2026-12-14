@@ -56,10 +56,13 @@ The following implementations can be discovered, but require manual instantiatio
 -   [neos/cache](https://github.com/neos/cache) ^7.0 | ^8.0 | ^9.0
 -   [nette/caching](https://github.com/nette/caching) ^3.3.1 | ^4.0
 -   [phpfastcache/phpfastcache](https://github.com/TruCopilot/phpfastcache) ^9.0
+-   [roadrunner/kv](https://github.com/roadrunner-php/kv) ^4.5
 -   [sabre/cache](https://github.com/sabre-io/cache) ^1.0 | ^2.0
 -   [spiral/cache](https://github.com/spiral/cache) ^3.0
+-   [spiral/roadrunner-kv](https://github.com/roadrunner-php/kv) ^2.0 | ^3.0 | ^4.0
 -   [symfony/cache](https://github.com/symfony/cache) ^3.3 | ^4.0 | ^5.0 | ^6.0 | ^7.0 | ^8.0
 -   [symfony/symfony](https://github.com/symfony/symfony) ^3.3 | ^4.0 | ^5.0 | ^6.0 | ^7.0 | ^8.0
+-   [topthink/framework](https://github.com/top-think/framework) ^6.0 | ^8.0
 -   [voku/simple-cache](https://github.com/voku/simple-cache) ^4.0 | ^5.0 | ^6.0
 -   [yiisoft/cache](https://github.com/yiisoft/cache) ^1.0 | ^2.0 | ^3.0
 -   [yiisoft/cache-apcu](https://github.com/yiisoft/cache-apcu) ^1.0

@@ -63,6 +63,7 @@ it('leaves out the releases of a package that have no PSR-16 class', function (s
     'cache/chain-adapter' => ['cache/chain-adapter', '1.1.0', '2.0.0'],
     'matthiasmullie/scrapbook' => ['matthiasmullie/scrapbook', '1.0.0', '1.4.8'],
     'nette/caching' => ['nette/caching', '3.3.0', '3.3.1'],
+    'topthink/framework' => ['topthink/framework', '5.1.42', '6.0.0'],
 ]);
 
 it('adds to the list allCandidates() already returned', function (): void {
@@ -182,6 +183,9 @@ it('appends the candidates that need configuration in allCandidates()', function
         'desarrolla2/cache',
         'kodus/file-cache',
         'cache/simple-cache-bridge',
+        'topthink/framework',
+        'spiral/roadrunner-kv',
+        'roadrunner/kv',
     ]);
 });
 

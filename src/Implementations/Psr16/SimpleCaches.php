@@ -354,5 +354,23 @@ final class SimpleCaches extends Implementation implements SimpleCachesContract
             version: '^1.0 | ^2.0',
             builder: static fn (): null => null,
         ));
+
+        $extendedCandidates->add(CandidateEntity::create(
+            package: 'topthink/framework',
+            version: '^6.0 | ^8.0',
+            builder: static fn (): null => null,
+        ));
+
+        $extendedCandidates->add(CandidateEntity::create(
+            package: 'spiral/roadrunner-kv',
+            version: '^2.0 | ^3.0 | ^4.0',
+            builder: static fn (): null => null,
+        ));
+
+        $extendedCandidates->add(CandidateEntity::create(
+            package: 'roadrunner/kv',
+            version: '^4.5',
+            builder: static fn (): null => null,
+        ));
     }
 }
